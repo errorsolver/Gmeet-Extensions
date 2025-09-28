@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Gmeet Extensions",
+  "version": "1.0.0",
+  "description": "",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
